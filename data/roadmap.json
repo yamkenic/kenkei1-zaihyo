@@ -1,0 +1,123 @@
+{
+  "source": "ネットスクール『建設業経理士1級 財務諸表 出題パターンと解き方 過去問題集』",
+  "phases": [
+    {
+      "id": "ph0",
+      "title": "Phase 0：建設業の特徴",
+      "color": "#22c55e",
+      "description": "建設業会計に特有の概念を学ぶ。日商簿記2級にはない出発点。",
+      "units": [
+        { "id": "u-0-1", "ch": "Ch.0", "no": "Sec.1", "title": "建設業会計の特徴", "ref": "1-4", "tags": ["建設業特有", "基礎"] },
+        { "id": "u-0-2", "ch": "Ch.0", "no": "Sec.2", "title": "建設業の財務諸表", "ref": "1-7", "tags": ["建設業特有", "財務諸表"] }
+      ]
+    },
+    {
+      "id": "ph1",
+      "title": "Phase 1：財務諸表の基礎知識",
+      "color": "#3b82f6",
+      "description": "会計の制度・原則・概念フレームワーク。第1問（論述）の中核。",
+      "units": [
+        { "id": "u-1-1", "ch": "Ch.1", "no": "Sec.1", "title": "会計制度",       "ref": "1-14", "tags": ["論述", "第1問"] },
+        { "id": "u-1-2", "ch": "Ch.1", "no": "Sec.2", "title": "企業会計原則",   "ref": "1-17", "tags": ["論述", "第1問", "原則"] },
+        { "id": "u-1-3", "ch": "Ch.1", "no": "Sec.3", "title": "損益会計",       "ref": "1-26", "tags": ["論述", "第1問"] },
+        { "id": "u-1-4", "ch": "Ch.1", "no": "Sec.4", "title": "資産会計",       "ref": "1-29", "tags": ["論述", "第1問", "資産"] }
+      ]
+    },
+    {
+      "id": "ph2",
+      "title": "Phase 2：損益計算書の作成",
+      "color": "#3b82f6",
+      "description": "PL の構造と作成手順。建設業特有の収益認識を含む。",
+      "units": [
+        { "id": "u-2-1", "ch": "Ch.2", "no": "Sec.1", "title": "損益計算書の概略",       "ref": "1-34", "tags": ["PL"] },
+        { "id": "u-2-2", "ch": "Ch.2", "no": "Sec.2", "title": "営業損益",               "ref": "1-36", "tags": ["PL", "営業損益"] },
+        { "id": "u-2-3", "ch": "Ch.2", "no": "Sec.3", "title": "営業外損益",             "ref": "1-41", "tags": ["PL", "営業外"] },
+        { "id": "u-2-4", "ch": "Ch.2", "no": "Sec.4", "title": "その他の項目",           "ref": "1-43", "tags": ["PL", "特別損益"] },
+        { "id": "u-2-5", "ch": "Ch.2", "no": "Sec.*", "title": "収益認識に関する会計基準", "ref": "1-46", "tags": ["新基準", "収益認識", "建設業特有"] }
+      ]
+    },
+    {
+      "id": "ph3",
+      "title": "Phase 3：貸借対照表の作成",
+      "color": "#0ea5e9",
+      "description": "BS の各勘定の評価・表示。論点最多・出題頻度高。",
+      "units": [
+        { "id": "u-3-1", "ch": "Ch.3", "no": "Sec.1", "title": "貸借対照表の概略", "ref": "1-58",  "tags": ["BS"] },
+        { "id": "u-3-2", "ch": "Ch.3", "no": "Sec.2", "title": "棚卸資産",         "ref": "1-62",  "tags": ["BS", "棚卸"] },
+        { "id": "u-3-3", "ch": "Ch.3", "no": "Sec.3", "title": "有価証券",         "ref": "1-66",  "tags": ["BS", "有価証券"] },
+        { "id": "u-3-4", "ch": "Ch.3", "no": "Sec.4", "title": "有形固定資産",     "ref": "1-74",  "tags": ["BS", "固定資産"] },
+        { "id": "u-3-5", "ch": "Ch.3", "no": "Sec.5", "title": "その他の資産",     "ref": "1-85",  "tags": ["BS", "繰延"] },
+        { "id": "u-3-6", "ch": "Ch.3", "no": "Sec.6", "title": "社債",             "ref": "1-89",  "tags": ["BS", "社債", "負債"] },
+        { "id": "u-3-7", "ch": "Ch.3", "no": "Sec.7", "title": "引当金",           "ref": "1-98",  "tags": ["BS", "引当金", "負債"] },
+        { "id": "u-3-8", "ch": "Ch.3", "no": "Sec.8", "title": "退職給付会計",     "ref": "1-106", "tags": ["BS", "退職給付", "負債"] },
+        { "id": "u-3-9", "ch": "Ch.3", "no": "Sec.9", "title": "純資産",           "ref": "1-112", "tags": ["BS", "純資産"] }
+      ]
+    },
+    {
+      "id": "ph4",
+      "title": "Phase 4：キャッシュ・フロー計算書",
+      "color": "#8b5cf6",
+      "description": "1級新規論点。営業・投資・財務の3区分。",
+      "units": [
+        { "id": "u-4-1", "ch": "Ch.4", "no": "Sec.1", "title": "キャッシュ・フロー計算書の作成", "ref": "1-128", "tags": ["CF", "新規論点"] }
+      ]
+    },
+    {
+      "id": "ph5",
+      "title": "Phase 5：財務諸表作成のテクニック",
+      "color": "#f59e0b",
+      "description": "第5問（精算表・PL/BS作成）直結のテクニック群。",
+      "units": [
+        { "id": "u-5-1", "ch": "Ch.5", "no": "Sec.1", "title": "精算表",           "ref": "1-136", "tags": ["第5問", "精算表"] },
+        { "id": "u-5-2", "ch": "Ch.5", "no": "Sec.2", "title": "損益計算書の作成", "ref": "1-140", "tags": ["第5問", "PL作成"] },
+        { "id": "u-5-3", "ch": "Ch.5", "no": "Sec.3", "title": "貸借対照表の作成", "ref": "1-142", "tags": ["第5問", "BS作成"] }
+      ]
+    },
+    {
+      "id": "ph6",
+      "title": "Phase 6：特殊論点",
+      "color": "#ef4444",
+      "description": "合否を分ける高難度論点。第4問頻出。",
+      "units": [
+        { "id": "u-6-1", "ch": "Ch.6", "no": "Sec.1", "title": "共同企業体会計（JV）", "ref": "1-146", "tags": ["建設業特有", "JV", "第4問"] },
+        { "id": "u-6-2", "ch": "Ch.6", "no": "Sec.2", "title": "連結財務諸表",         "ref": "1-155", "tags": ["連結", "第4問"] },
+        { "id": "u-6-3", "ch": "Ch.6", "no": "Sec.3", "title": "税効果会計",           "ref": "1-178", "tags": ["税効果", "第4問"] },
+        { "id": "u-6-4", "ch": "Ch.6", "no": "Sec.4", "title": "企業結合",             "ref": "1-183", "tags": ["企業結合", "第4問"] },
+        { "id": "u-6-5", "ch": "Ch.6", "no": "Sec.5", "title": "外貨換算会計",         "ref": "1-189", "tags": ["外貨", "第4問"] },
+        { "id": "u-6-6", "ch": "Ch.6", "no": "Sec.6", "title": "リース会計",           "ref": "1-194", "tags": ["リース", "第4問"] },
+        { "id": "u-6-7", "ch": "Ch.6", "no": "Sec.7", "title": "デリバティブ",         "ref": "1-196", "tags": ["デリバティブ", "第4問"] },
+        { "id": "u-6-8", "ch": "Ch.6", "no": "Sec.8", "title": "減損会計",             "ref": "1-205", "tags": ["減損", "第4問"] },
+        { "id": "u-6-9", "ch": "Ch.6", "no": "Sec.9", "title": "資産除去債務",         "ref": "1-211", "tags": ["資産除去債務", "第4問"] }
+      ]
+    }
+  ],
+  "links": {
+    "calcTemplates": {
+      "u-6-2": ["consolidation-eval-nci-goodwill"],
+      "u-6-3": ["tax-effect-basic"],
+      "u-6-6": ["finance-lease-basic"],
+      "u-6-8": ["impairment-loss"]
+    },
+    "worksheets": {
+      "u-5-1": ["ws-001", "ws-r30", "ws-r31", "ws-r32", "ws-r33", "ws-r35", "ws-r36", "ws-r37", "ws-r38"],
+      "u-5-2": ["ws-001", "ws-r30", "ws-r31", "ws-r32", "ws-r33", "ws-r35", "ws-r36", "ws-r37", "ws-r38"],
+      "u-5-3": ["ws-001", "ws-r30", "ws-r31", "ws-r32", "ws-r33", "ws-r35", "ws-r36", "ws-r37", "ws-r38"]
+    },
+    "pastSets": {
+      "u-3-3": [{ "set": "r35", "section": 2 }],
+      "u-3-1": [{ "set": "r36", "section": 2 }],
+      "u-2-5": [{ "set": "r37", "section": 2 }],
+      "u-3-4": [{ "set": "r38", "section": 2 }],
+      "u-6-2": [{ "set": "r34", "section": 4 }]
+    },
+    "theory": {
+      "u-1-2": ["t-conservatism"],
+      "u-1-1": ["t-going-concern"],
+      "u-1-3": ["t-realization-principle", "t-revenue-concept"],
+      "u-1-4": ["t-asset-valuation-basis"],
+      "u-3-3": ["t-securities-valuation"],
+      "u-3-7": ["t-allowance-purpose", "t-construction-loss-allowance"],
+      "u-3-9": ["t-equity-concept"]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1f6feb" />
+  <title>建設業経理士1級 財務諸表 対策</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <button id="nav-toggle" class="icon-btn" aria-label="メニュー">☰</button>
+    <h1 class="app-title">建経1級 財務諸表</h1>
+    <span class="header-spacer"></span>
+    <span id="today-streak" class="streak" title="連続学習日数">🔥 0日</span>
+  </header>
+
+  <nav id="side-nav" class="side-nav" aria-label="ナビゲーション">
+    <ul>
+      <li><a href="#/" data-route="home">🏠 ホーム</a></li>
+      <li><a href="#/guide" data-route="guide">📘 学習の進め方</a></li>
+      <li><a href="#/roadmap" data-route="roadmap">📚 学習ロードマップ</a></li>
+      <li><a href="#/theory" data-route="theory">🖋 第1問論述対策</a></li>
+      <li><a href="#/quiz" data-route="quiz">📝 一問一答</a></li>
+      <li><a href="#/journal" data-route="journal">📒 仕訳ドリル</a></li>
+      <li><a href="#/fill" data-route="fill">📑 穴埋め問題</a></li>
+      <li><a href="#/calc" data-route="calc">🧮 計算問題</a></li>
+      <li><a href="#/exam" data-route="exam">⏱ 模試（オリジナル）</a></li>
+      <li><a href="#/past" data-route="past">🗂 過去問</a></li>
+      <li><a href="#/drill" data-route="drill">🎲 ランダム計算ドリル</a></li>
+      <li><a href="#/worksheet" data-route="worksheet">🧾 第5問 精算表</a></li>
+      <li><a href="#/review" data-route="review">🔁 復習リスト</a></li>
+      <li><a href="#/stats" data-route="stats">📊 学習統計</a></li>
+      <li><a href="#/glossary" data-route="glossary">📖 用語集</a></li>
+      <li><a href="#/settings" data-route="settings">⚙ 設定</a></li>
+    </ul>
+  </nav>
+
+  <main id="app-root" class="app-main" role="main">
+    <!-- ルータが各画面をここに描画 -->
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
